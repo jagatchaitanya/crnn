@@ -17,7 +17,7 @@ This repository contains an end-to-end implementation of a hybrid
 
 This code supports **any dataset** consisting of:
 - A folder of `.wav` files (`data/utterances/`)
-- A `labels.txt` file mapping each file to label **1 (CAS)** or **0 (non-CAS)**
+- A `labels.txt` file mapping each file to label **1** or **0**
 
 The architecture is based on the methodology proposed in  
 *“Hybrid CRNN–Transformer Cascades for Reliable Diagnosis of Childhood Apraxia of Speech”*.
